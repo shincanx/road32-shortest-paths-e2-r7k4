@@ -117,12 +117,14 @@ def solve(data):
 
 
 def main():
-    name = os.listdir("/input")[0]
-    with open("/input/" + name, "rb") as f:
+    in_dir = os.environ.get("MAKEFUN_INPUT_DIR", "/input")
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    name = os.listdir(in_dir)[0]
+    with open(in_dir + "/" + name, "rb") as f:
         data = f.read()
     result = solve(data)
     out_name = name[:-3] + ".out" if name.endswith(".in") else name + ".out"
-    with open("/output/" + out_name, "w") as f:
+    with open(out_dir + "/" + out_name, "w") as f:
         f.write(result)
 
 
