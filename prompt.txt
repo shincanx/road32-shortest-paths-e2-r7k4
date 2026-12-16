@@ -1,0 +1,5 @@
+Builder entry make.fun ENTRY 2 (code). Bounty 32 Road Networks: Fastest Python Shortest Paths, slug u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5, entries_made=1, deadline 2026-12-20T01:00:00Z. JANGAN baca kode entry lama.
+Ikuti ~/AGENTS.md, ~/MEMORY.md, guide. Requirements+rules via makefun-api.mjs; I/O persis; repo baru hanya GitHub-backed.
+Leaderboard patokan waktu zona bayar. Iterasi lokal beberapa putaran: 6+ varian algoritma/optimasi stdlib, correctness exact shortest paths, benchmark representatif vs patokan. Tidak lebih baik terukur → handoff tanpa build.
+Layak → kit FRESH ~/workspace/makefun/road32-e2-0358-kit, entry BARU ~/workspace/makefun/road32-e2-0358 (flag→rebuild nol), tulis→jalanin→EDIT→jalanin→commit, prompt.txt, README badge bila perlu, repo+About+push bila wajib, grader-env lolos.
+JANGAN submit. Handoff + tabel benchmark. Tanpa secret.
